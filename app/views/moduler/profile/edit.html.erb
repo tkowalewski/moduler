@@ -13,6 +13,7 @@
         <%= render(::Moduler::Form::EmailComponent.new(form, :email_address, label: t(".label.email_address"), disabled: :disabled)) %>
         <%= render(::Moduler::Form::TextComponent.new(form, :name, label: t(".label.name"), description: t(".description.name"))) %>
         <%= render(::Moduler::Form::SelectComponent.new(form, :time_zone, ActiveSupport::TimeZone.all.map { |zone| [ zone.to_s, zone.name ] }, label: t(".label.time_zone"), description: t(".description.time_zone"), include_blank: t(".time_zone_default", time_zone: Time.zone_default.to_s))) %>
+        <%= render(::Moduler::Form::SelectComponent.new(form, :locale, I18n.available_locales.map { |locale| [ t("locales.#{locale}", default: locale.to_s), locale.to_s ] }, label: t(".label.locale"), description: t(".description.locale"), include_blank: t(".locale_default", default_locale: I18n.default_locale))) %>
       <% end %>
 
       <%= render(::Moduler::Form::SectionComponent.new(t(".section.password"), divider: true)) do %>

@@ -113,6 +113,17 @@ module Moduler
       end
     end
 
+    test "edit renders the locale select with the application default" do
+      sign_in_as @user
+
+      get "/application/profile/edit"
+
+      assert_select "select[name='user[locale]']" do
+        assert_select "option[value='']", text: "Application default (en)"
+        assert_select "option[value='en']", text: "en"
+      end
+    end
+
     test "update changes the time zone without the current password" do
       sign_in_as @user
 
@@ -132,6 +143,26 @@ module Moduler
 
       assert_redirected_to "/application/profile/edit"
       assert_nil @user.reload.time_zone
+    end
+
+    test "update changes the locale without the current password" do
+      sign_in_as @user
+
+      patch "/application/profile", params: { user: { locale: "en", password_challenge: "", password: "", password_confirmation: "" } }
+
+      assert_redirected_to "/application/profile/edit"
+      assert_equal "en", @user.reload.locale
+      follow_redirect!
+      assert_select "select[name='user[locale]'] option[value='en'][selected]"
+    end
+
+    test "update with an unknown locale re-renders the form" do
+      sign_in_as @user
+
+      patch "/application/profile", params: { user: { locale: "xx", password_challenge: "", password: "", password_confirmation: "" } }
+
+      assert_response :unprocessable_entity
+      assert_nil @user.reload.locale
     end
 
     test "update with an unknown time zone re-renders the form" do

@@ -9,6 +9,7 @@ module Moduler
     default_form_builder FormBuilder
 
     prepend_before_action :set_current_request
+    before_action :set_locale
 
     rescue_from Pundit::NotAuthorizedError, with: :not_authorized
 
@@ -20,6 +21,10 @@ module Moduler
     def set_current_request
       Current.ip_address = request.remote_ip
       Current.request_id = request.request_id
+    end
+
+    def set_locale
+      I18n.locale = current_user ? current_user.locale || I18n.default_locale : I18n.default_locale
     end
 
     def current_user

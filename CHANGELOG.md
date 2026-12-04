@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Per-user locale: users can choose an available language in their profile (`moduler_users.locale`, or the application default when empty). The selected locale is applied to signed-in requests. Host applications need to copy and run the new migration (`bin/rails moduler:install:migrations && bin/rails db:migrate`).
+
 ## [0.9.0] - 2026-11-20
 
 ### Added
