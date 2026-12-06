@@ -1,0 +1,25 @@
+pl:
+  moduler:
+    profile:
+      sessions:
+        index:
+          title: Sesje
+          description: Urządzenia, na których jesteś zalogowany na swoim koncie. Unieważnij każdą sesję, której nie rozpoznajesz.
+          action:
+            revoke_all: Unieważnij wszystkie
+          confirmation:
+            revoke: Zostaniesz wylogowany ze wszystkich sesji, w tym z tej. Czy na pewno?
+        session:
+          action:
+            destroy: Unieważnij
+          status:
+            active: Aktywna
+            signed_out: Wylogowana
+            current: To urządzenie
+          signed_in: Zalogowano %{time} temu
+          signed_out: Wylogowano %{time} temu
+          unknown_ip: Nieznany adres IP
+          unknown_device: Nieznane urządzenie
+          confirmation:
+            destroy: Czy na pewno?
+            destroy_current: Zostaniesz wylogowany z tego urządzenia. Czy na pewno?

@@ -1,0 +1,82 @@
+pl:
+  moduler:
+    administration:
+      emails:
+        kinds:
+          custom: Własny
+          system: Systemowy
+          newsletter: Newsletter
+        index:
+          title: E-maile
+          description: E-maile tworzone tutaj i wysyłane do wybranych użytkowników lub z kodu, na podstawie zdarzenia.
+          empty: Nie znaleziono e-maili
+          action:
+            new: Utwórz
+        email:
+          sent:
+            zero: Jeszcze nie wysłano
+            one: Wysłano do 1 użytkownika
+            few: Wysłano do %{count} użytkowników
+            many: Wysłano do %{count} użytkowników
+            other: Wysłano do %{count} użytkownika
+          updated: Zaktualizowano %{time} temu
+          action:
+            deliver: Wyślij
+            edit: Edytuj
+            destroy: Usuń
+          confirmation:
+            destroy: Usunąć "%{subject}"? Wysłane już kopie pozostaną w profilach odbiorców.
+        create:
+          notice: E-mail został utworzony
+        update:
+          notice: E-mail został zaktualizowany
+        destroy:
+          notice: E-mail został usunięty
+        form:
+          title: E-mail
+          label:
+            subject: Temat
+            sender: Nadawca
+            kind: Rodzaj
+            event: Zdarzenie
+            body: Treść
+            attachments: Załączniki
+          placeholder:
+            sender: Wsparcie <support@example.com>
+            event: order.paid
+          description:
+            sender: Opcjonalne. Zastępuje domyślny adres Od. Adres lub "Imię <adres>".
+            event: 'Opcjonalne. Pozwala kodowi wysłać e-mail przez Moduler::Email.deliver_event("order.paid", to: user). Małe litery, cyfry i podkreślenia, oddzielone kropkami. Każde zdarzenie może mieć jeden e-mail. Aplikacja wysyła user.signup po rejestracji użytkownika.'
+            body: Markdown.
+          action:
+            save: Zapisz
+        deliveries:
+          new:
+            title: Wyślij "%{subject}"
+            description: Wybierz, kto otrzyma e-mail. Użytkowników, do których został już wysłany lub zakolejkowany, nie można wybrać ponownie.
+            empty: Nie znaleziono użytkowników
+            placeholder:
+              role: Dowolna rola
+              sent: Wysłano lub nie
+            sent:
+              "true": Wysłano
+              "false": Nie wysłano
+            per_page:
+              one: "%{count} na stronę"
+              few: "%{count} na stronę"
+              many: "%{count} na stronę"
+              other: "%{count} na stronę"
+            status:
+              sent: Wysłano %{time}
+              queued: W kolejce
+              not_sent: Nie wysłano
+            action:
+              select_all: Zaznacz wszystko na tej stronie
+              submit: Wyślij do wybranych
+          create:
+            notice:
+              zero: E-mail nie został zakolejkowany dla nikogo
+              one: E-mail został zakolejkowany dla 1 użytkownika
+              few: E-mail został zakolejkowany dla %{count} użytkowników
+              many: E-mail został zakolejkowany dla %{count} użytkowników
+              other: E-mail został zakolejkowany dla %{count} użytkownika

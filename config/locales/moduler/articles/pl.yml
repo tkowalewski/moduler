@@ -1,0 +1,13 @@
+pl:
+  moduler:
+    articles:
+      index:
+        title: Artykuły
+        description: Przeczytaj najnowsze artykuły.
+        empty: Nie opublikowano jeszcze żadnych artykułów.
+      article:
+        action:
+          show: Czytaj więcej
+      show:
+        action:
+          index: "← Wszystkie artykuły"

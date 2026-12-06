@@ -1,0 +1,42 @@
+pl:
+  moduler:
+    administration:
+      articles:
+        statuses:
+          unpublished: Nieopublikowany
+          published: Opublikowany
+        index:
+          title: Artykuły
+          description: Wpisy publikowane na Twojej publicznej stronie
+          empty: Nie znaleziono artykułów
+          action:
+            new: Utwórz
+        article:
+          created: Utworzono %{time} temu
+          action:
+            edit: Edytuj
+            destroy: Usuń
+          confirmation:
+            destroy: Czy na pewno?
+        create:
+          notice: Artykuł został utworzony
+        update:
+          notice: Artykuł został zaktualizowany
+        destroy:
+          notice: Artykuł został usunięty
+        form:
+          title: Artykuł
+          label:
+            title: Tytuł
+            status: Status
+            path: Ścieżka
+            description: Opis
+            keywords: Słowa kluczowe
+            content: Treść
+          description:
+            status: Tylko opublikowane artykuły są widoczne na publicznej stronie.
+            path: Adres URL artykułu -- tylko litery, cyfry i myślniki.
+            description: Wyświetlany w wynikach wyszukiwania i podglądach w mediach społecznościowych.
+            keywords: Oddzielone przecinkami, do wyników wyszukiwania i podglądów w mediach społecznościowych.
+          action:
+            save: Zapisz

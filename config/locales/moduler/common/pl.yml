@@ -1,0 +1,30 @@
+pl:
+  moduler:
+    common:
+      administration:
+        sidebar:
+          action:
+            users: Użytkownicy
+            sessions: Sesje
+            articles: Artykuły
+            documents: Dokumenty
+            emails: E-maile
+            preferences: Preferencje
+            organizations: Organizacje
+            roles: Role
+            memberships: Członkowie
+            audit_events: Dziennik audytu
+      organization_switcher:
+        label: Organizacja
+        current: Bieżąca organizacja
+      profile:
+        sidebar:
+          action:
+            profile: Profil
+            sessions: Sesje
+            sent_emails: E-maile
+      header:
+        nav:
+          home: Strona główna
+        action:
+          sign_out: Wyloguj się

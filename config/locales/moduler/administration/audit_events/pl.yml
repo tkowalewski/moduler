@@ -1,0 +1,30 @@
+pl:
+  moduler:
+    administration:
+      audit_events:
+        index:
+          title: Dziennik audytu
+          description: Co zostało zrobione w aplikacji, przez kogo i kiedy. Szukaj po akcji, adresie e-mail lub adresie IP.
+          empty: Nie znaleziono zdarzeń.
+        audit_event:
+          created: "%{time} temu"
+          unknown_user: Nieznany użytkownik
+          unknown_ip: Nieznany adres IP
+          action:
+            show: Szczegóły
+        show:
+          action:
+            back: Wróć do dziennika audytu
+          label:
+            user: Użytkownik
+            organization: Organizacja
+            subject: Obiekt
+            ip_address: Adres IP
+            request_id: ID żądania
+            before: Przed
+            after: Po
+          changes: Zmiany
+          details: Szczegóły
+          empty: (puste)
+          unknown: Nieznane
+          none: Brak

@@ -1,0 +1,34 @@
+pl:
+  moduler:
+    profile:
+      edit:
+        title: Profil
+        label:
+          email_address: Adres e-mail
+          name: Imię
+          time_zone: Strefa czasowa
+          locale: Język
+          password: Nowe hasło
+          password_confirmation: Potwierdź nowe hasło
+          password_challenge: Obecne hasło
+        description:
+          name: Opcjonalne. Wyświetlane zamiast Twojego adresu e-mail.
+          time_zone: Daty i godziny w aplikacji są wyświetlane w tej strefie czasowej.
+          locale: Język używany przez aplikację.
+          password_confirmation: Pozostaw puste, aby zachować obecne hasło. Zmiana wylogowuje Cię z pozostałych aktywnych sesji.
+          password_challenge: Wymagane do zapisania zmian hasła.
+        time_zone_default: "Domyślna aplikacji %{time_zone}"
+        locale_default: "Domyślny aplikacji (%{default_locale})"
+        action:
+          save: Zapisz
+        section:
+          data: Twoje dane
+          password: Zmień hasło
+          current_password: Potwierdź zmiany
+        sidebar:
+          profile: Profil
+          notifications: Powiadomienia
+          security: Bezpieczeństwo
+          billing: Rozliczenia
+      update:
+        notice: Twój profil został zaktualizowany

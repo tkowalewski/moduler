@@ -1,0 +1,32 @@
+pl:
+  moduler:
+    components:
+      filter:
+        placeholder:
+          query: Szukaj...
+          organization: Wszystkie organizacje
+        action:
+          filter: Filtruj
+          clear: Wyczyść
+      list:
+        empty: Nie znaleziono wyników.
+      form:
+        attachments:
+          action:
+            add: Dodaj załącznik
+            remove: Usuń
+        wysiwyg:
+          action:
+            bold: B
+            italic: I
+            h1: H1
+            h2: H2
+            h3: H3
+            quote: Cytat
+            code: Kod
+            ul: Lista
+            ol: 1. Lista
+            fenced_code: "</>"
+            link: Link
+            image: Obraz
+            upload: Prześlij

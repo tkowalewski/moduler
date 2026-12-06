@@ -16,6 +16,10 @@ module Moduler
       app.config.assets.precompile += %w[moduler/manifest.js]
     end
 
+    initializer "moduler.i18n_pluralization" do
+      I18n::Backend::Simple.include(I18n::Backend::Pluralization)
+    end
+
     initializer "moduler.routes" do
       Engine.routes.append do
         instance_exec(&Moduler.router.routes) if Moduler.router&.routes

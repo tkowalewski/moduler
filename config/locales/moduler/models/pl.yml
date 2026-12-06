@@ -1,0 +1,8 @@
+pl:
+  activerecord:
+    errors:
+      models:
+        moduler/membership:
+          attributes:
+            user:
+              not_member: musi mieć rolę członka

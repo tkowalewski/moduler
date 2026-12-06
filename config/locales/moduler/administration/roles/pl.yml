@@ -1,0 +1,34 @@
+pl:
+  moduler:
+    administration:
+      roles:
+        index:
+          title: Role
+          description: Role, jakie mogą mieć członkowie organizacji, i uprawnienia, które nadają
+          empty: Nie znaleziono ról
+          action:
+            new: Utwórz
+        role:
+          permissions:
+            zero: Brak uprawnień
+            one: 1 uprawnienie
+            few: "%{count} uprawnienia"
+            many: "%{count} uprawnień"
+            other: "%{count} uprawnienia"
+          created: Utworzono %{time} temu
+          action:
+            edit: Edytuj
+        create:
+          notice: Rola została utworzona
+        update:
+          notice: Rola została zaktualizowana
+        form:
+          title: Rola
+          label:
+            organization: Organizacja
+            name: Nazwa
+            permissions: Uprawnienia
+          description:
+            organization_locked: Organizacji nie można zmienić.
+          action:
+            save: Zapisz

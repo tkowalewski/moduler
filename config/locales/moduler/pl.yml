@@ -1,0 +1,5 @@
+pl:
+  moduler:
+    flash:
+      not_authorized: Nie masz uprawnień do wykonania tej akcji.
+      organization_not_found: Nie masz dostępu do tej organizacji.

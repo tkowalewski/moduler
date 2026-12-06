@@ -1,0 +1,35 @@
+pl:
+  moduler:
+    administration:
+      memberships:
+        index:
+          title: Członkowie
+          description: Użytkownicy należący do organizacji i ich rola w każdej z nich
+          empty: Nie znaleziono członków
+          action:
+            new: Dodaj
+        membership:
+          created: Dodano %{time} temu
+          action:
+            edit: Edytuj
+            destroy: Usuń
+          confirmation:
+            destroy: Usunąć %{email_address} z organizacji %{organization}?
+        create:
+          notice: Członek został dodany
+        update:
+          notice: Członek został zaktualizowany
+        destroy:
+          notice: Członek został usunięty
+        form:
+          title: Członek
+          label:
+            organization: Organizacja
+            user: Użytkownik
+            role: Rola
+          description:
+            user: Tylko użytkownicy z rolą członka mogą należeć do organizacji.
+            role: Role wybranej organizacji.
+            locked: Organizacji i użytkownika nie można zmienić.
+          action:
+            save: Zapisz

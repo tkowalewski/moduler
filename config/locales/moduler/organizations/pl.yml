@@ -1,0 +1,5 @@
+pl:
+  moduler:
+    organizations:
+      show:
+        no_resources: Nie masz dostępu do żadnej strony w tej organizacji.

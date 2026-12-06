@@ -1,0 +1,11 @@
+pl:
+  moduler:
+    profile:
+      sent_emails:
+        index:
+          title: E-maile
+          description: E-maile wysłane na Twój adres.
+          empty: Nie wysłano jeszcze do Ciebie żadnych e-maili.
+          action:
+            show: Zobacz
+            download: Pobierz %{filename}

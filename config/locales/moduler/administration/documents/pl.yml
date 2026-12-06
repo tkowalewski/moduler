@@ -1,0 +1,35 @@
+pl:
+  moduler:
+    administration:
+      documents:
+        kinds:
+          privacy_policy: Polityka prywatności
+          terms_and_conditions: Regulamin
+          data_processing_agreement: Umowa powierzenia przetwarzania danych
+        index:
+          title: Dokumenty
+          description: Dokumenty prawne akceptowane przez użytkowników, np. polityka prywatności lub regulamin
+          empty: Nie znaleziono dokumentów
+          action:
+            new: Utwórz
+        document:
+          created: Utworzono %{time} temu
+          action:
+            download: Pobierz
+            edit: Edytuj
+        create:
+          notice: Dokument został utworzony
+        update:
+          notice: Dokument został zaktualizowany
+        form:
+          title: Dokument
+          label:
+            name: Nazwa
+            kind: Rodzaj
+            file: Plik
+          description:
+            file: PDF, mniejszy niż 10 MB. Pliku nie można zmienić po utworzeniu dokumentu.
+            file_locked: Pliku nie można zmienić.
+            no_file: Brak pliku
+          action:
+            save: Zapisz

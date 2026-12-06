@@ -1,0 +1,44 @@
+pl:
+  moduler:
+    administration:
+      preferences:
+        kinds:
+          string: Tekst
+          boolean: Wartość logiczna
+          integer: Liczba całkowita
+        index:
+          title: Preferencje
+          description: Ustawienia i przełączniki funkcji odczytywane w kodzie jako Moduler::Preference::NAME, zmienne bez wdrożenia.
+          empty: Nie znaleziono preferencji
+          placeholder:
+            query: Szukaj po nazwie lub rodzaju...
+          action:
+            new: Utwórz
+        preference:
+          updated: Zaktualizowano %{time} temu
+          action:
+            edit: Edytuj
+            destroy: Usuń
+          confirmation:
+            destroy: Usunąć %{name}? Kod odczytujący Moduler::Preference::%{name} otrzyma nil.
+        create:
+          notice: Preferencja została utworzona
+        update:
+          notice: Preferencja została zaktualizowana
+        destroy:
+          notice: Preferencja została usunięta
+        form:
+          title: Preferencja
+          label:
+            name: Nazwa
+            kind: Rodzaj
+            value: Wartość
+          placeholder:
+            name: WAITLIST
+            value: "true"
+          description:
+            name: Odczytywana w kodzie jako Moduler::Preference::NAME. Wielkie litery, cyfry i podkreślenia, zaczynając od litery.
+            kind: Sposób rzutowania wartości. Wartość logiczna to true lub false, liczba całkowita to liczba bez części ułamkowej, tekst jest używany bez zmian.
+            value: Wartość logiczna musi być "true" lub "false" (wielkość liter i otaczające spacje są ignorowane). Liczba całkowita musi być liczbą bez części ułamkowej.
+          action:
+            save: Zapisz

@@ -1,0 +1,21 @@
+pl:
+  moduler:
+    users:
+      new:
+        title: "Utwórz konto"
+        subtitle: "Masz już konto?"
+        action:
+          sign_in: "Zaloguj się"
+          sign_up: "Zarejestruj się"
+        label:
+          email_address: "Adres e-mail"
+          password: "Hasło"
+        placeholder:
+          email_address: "Adres e-mail"
+          password: "Hasło"
+          password_confirmation: "Potwierdź hasło"
+        description:
+          password: "Użyj co najmniej 8 znaków, w tym co najmniej 1 cyfry i 1 małej litery"
+      create:
+        success: "Użytkownik został utworzony."
+        rate_limited: "Zbyt wiele prób rejestracji. Spróbuj ponownie za kilka minut."

@@ -1,0 +1,17 @@
+pl:
+  activemodel:
+    errors:
+      models:
+        moduler/document_acceptance:
+          not_all_accepted: Zaakceptuj wszystkie dokumenty, aby kontynuować.
+  moduler:
+    document_acceptances:
+      new:
+        title: Zanim przejdziesz dalej
+        description: Przeczytaj i zaakceptuj poniższe dokumenty, aby uzyskać dostęp do panelu.
+        accept: "Przeczytałem i akceptuję: %{name}"
+        action:
+          read: Przeczytaj dokument
+          submit: Akceptuj i kontynuuj
+      create:
+        notice: Dziękujemy. Możesz teraz korzystać z panelu.

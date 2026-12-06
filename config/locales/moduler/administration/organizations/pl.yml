@@ -1,0 +1,26 @@
+pl:
+  moduler:
+    administration:
+      organizations:
+        index:
+          title: Organizacje
+          description: Organizacje zarejestrowane w aplikacji
+          empty: Nie znaleziono organizacji
+          action:
+            new: Utwórz
+        organization:
+          created: Utworzono %{time} temu
+          action:
+            memberships: Członkowie
+            roles: Role
+            edit: Edytuj
+        create:
+          notice: Organizacja została utworzona
+        update:
+          notice: Organizacja została zaktualizowana
+        form:
+          title: Organizacja
+          label:
+            name: Nazwa
+          action:
+            save: Zapisz

@@ -1,0 +1,54 @@
+pl:
+  moduler:
+    administration:
+      users:
+        roles:
+          member: Członek
+          administrator: Administrator
+        statuses:
+          waitlisted: Na liście oczekujących
+          active: Aktywny
+          inactive: Nieaktywny
+        index:
+          title: Użytkownicy
+          description: Zarządzaj kontami użytkowników i ich rolami. Szukaj użytkowników po adresie e-mail lub imieniu.
+          empty: Nie znaleziono użytkowników.
+          action:
+            new: Utwórz
+        new:
+          title: Nowy użytkownik
+          label:
+            email_address: Adres e-mail
+            name: Imię
+            role: Rola
+            status: Status
+            password: Hasło
+          description:
+            name: Opcjonalne. Wyświetlane zamiast adresu e-mail.
+            password: Użyj co najmniej 8 znaków.
+          section:
+            data: Dane użytkownika
+            password: Hasło
+          action:
+            create: Utwórz
+        create:
+          notice: Użytkownik został utworzony
+        edit:
+          title: Edytuj użytkownika
+          label:
+            email_address: Adres e-mail
+            name: Imię
+            role: Rola
+            status: Status
+          description:
+            name: Opcjonalne. Wyświetlane zamiast adresu e-mail.
+          section:
+            data: Dane użytkownika
+          action:
+            save: Zapisz
+        update:
+          notice: Użytkownik został zaktualizowany
+        user:
+          action:
+            edit: Edytuj
+          created: Utworzono %{time} temu

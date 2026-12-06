@@ -1,0 +1,19 @@
+pl:
+  moduler:
+    sessions:
+      new:
+        title: Zaloguj się na swoje konto
+        subtitle: Wpisz adres e-mail i hasło, aby się zalogować.
+        action:
+          sign_in: Zaloguj się
+          sign_up: Zarejestruj się
+        label:
+          email_address: Adres e-mail
+          password: Hasło
+        placeholder:
+          email_address: Wpisz swój adres e-mail
+          password: Wpisz swoje hasło
+      create:
+        invalid_credentials: Nieprawidłowe dane logowania
+        inactive_account: Twoje konto nie ma dostępu do panelu.
+        rate_limited: Zbyt wiele prób logowania. Spróbuj ponownie za kilka minut.

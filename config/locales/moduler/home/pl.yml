@@ -1,0 +1,7 @@
+pl:
+  moduler:
+    home:
+      index:
+        title: "Witaj, %{name}"
+        description: Wybierz organizację, aby kontynuować.
+        empty: Nie należysz jeszcze do żadnej organizacji. Poproś administratora o dodanie Cię do jednej.

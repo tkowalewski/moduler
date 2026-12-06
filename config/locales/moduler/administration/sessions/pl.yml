@@ -1,0 +1,24 @@
+pl:
+  moduler:
+    administration:
+      sessions:
+        index:
+          title: Sesje
+          description: Sesje wszystkich użytkowników. Szukaj sesji po adresie e-mail, adresie IP lub urządzeniu i unieważniaj dowolną z nich.
+          empty: Nie znaleziono sesji.
+        destroy:
+          notice: Sesja została unieważniona
+        session:
+          action:
+            destroy: Unieważnij
+          status:
+            active: Aktywna
+            signed_out: Wylogowana
+            current: To urządzenie
+          signed_in: Zalogowano %{time} temu
+          signed_out: Wylogowano %{time} temu
+          unknown_ip: Nieznany adres IP
+          unknown_device: Nieznane urządzenie
+          confirmation:
+            destroy: Użytkownik zostanie wylogowany z tej sesji. Czy na pewno?
+            destroy_current: Zostaniesz wylogowany z tego urządzenia. Czy na pewno?
